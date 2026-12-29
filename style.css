@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 16px; }
+h1 { background: #f5c400; color: #17263a; padding: 16px; }
+input, select, button { padding: 8px; margin: 4px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }

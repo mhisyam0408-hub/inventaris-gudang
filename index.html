@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventaris Gudang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sistem Manajemen Inventaris Gudang dengan Hierarki Pengguna</h1>
+
+  <label>Peran:
+    <select id="peran">
+      <option value="staf">Staf Gudang</option>
+      <option value="supervisor">Supervisor</option>
+      <option value="manajer">Manajer</option>
+    </select>
+  </label>
+
+  <section id="formTransaksi">
+    <h2>Catat Transaksi</h2>
+    <select id="barang"></select>
+    <select id="jenis"><option>Masuk</option><option>Keluar</option></select>
+    <input id="jumlah" type="number" min="1" placeholder="Jumlah">
+    <button onclick="kirim()">Kirim</button>
+  </section>
+
+  <section id="formBarang">
+    <h2>Tambah Barang</h2>
+    <input id="nama" placeholder="Nama barang">
+    <input id="stokAwal" type="number" min="0" placeholder="Stok awal">
+    <button onclick="tambahBarang()">Tambah</button>
+  </section>
+
+  <h2>Stok Barang</h2>
+  <table id="tabelStok"></table>
+
+  <h2>Transaksi</h2>
+  <table id="tabelTransaksi"></table>
+
+  <script src="script.js"></script>
+</body>
+</html>
